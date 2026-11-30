@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Travel Visa Requirements &amp; Document Checklist</title>
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="ph ph-airplane-tilt"></i>
+                </div>
+                <div>
+                    <h1 class="brand-title">GlobalVoyage Visa &amp; Check</h1>
+                    <p class="brand-subtitle">Tourist Travel Visa Requirements &amp; Mandatory Document Checklist</p>
+                </div>
+            </div>
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <span class="search-icon">
+                        <i class="ph ph-magnifying-glass"></i>
+                    </span>
+                    <input type="text" id="searchInput" placeholder="Search destination (e.g. Thailand, Dubai, Japan)..." class="search-input">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Hero Banner / Team Tag -->
+        <section class="hero-banner">
+            <div>
+                <span class="hero-badge">The Innovators Project</span>
+                <h2 class="hero-title">Explore Worldwide Visa Rules &amp; Document Checklists</h2>
+                <p class="hero-description">Quickly check travel visa requirements, mandatory document checklists, processing fees, and embassy timelines across 50+ global tourist destinations.</p>
+            </div>
+            <div class="hero-stat-card">
+                <div class="hero-stat-label">Total Destinations</div>
+                <div id="destCount" class="hero-stat-value">50+ Nations</div>
+            </div>
+        </section>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter destinations by visa category">
+            <button type="button" data-category="All" class="filter-btn active">All Destinations</button>
+            <button type="button" data-category="Visa Free" class="filter-btn">Visa Free</button>
+            <button type="button" data-category="Visa on Arrival" class="filter-btn">Visa on Arrival</button>
+            <button type="button" data-category="Instant eVisa" class="filter-btn">Instant eVisa</button>
+            <button type="button" data-category="Embassy Visa Required" class="filter-btn">Embassy Visa</button>
+        </div>
+
+        <!-- Destinations Grid -->
+        <div id="destinationsGrid" class="destinations-grid">
+            <!-- Populated via JS -->
+        </div>
+
+    </main>
+
+    <!-- Checklist & Details Modal -->
+    <div id="detailModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalCountryName">
+        <div class="modal-dialog">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <span id="modalFlag" class="modal-flag"></span>
+                    <div>
+                        <h3 id="modalCountryName" class="modal-country-name"></h3>
+                        <p id="modalVisaType" class="modal-visa-type"></p>
+                    </div>
+                </div>
+                <button type="button" id="modalCloseIconBtn" class="modal-close-icon" aria-label="Close modal">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body">
+
+                <!-- Quick Info Cards -->
+                <div class="quick-info-grid">
+                    <div class="info-card">
+                        <div class="info-card-label">
+                            <i class="ph ph-currency-dollar"></i> Processing Fee
+                        </div>
+                        <div id="modalFee" class="info-card-value"></div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-label">
+                            <i class="ph ph-clock"></i> Processing Timeline
+                        </div>
+                        <div id="modalTimeline" class="info-card-value"></div>
+                    </div>
+                </div>
+
+                <!-- Mandatory Document Checklist Generator -->
+                <div class="checklist-section">
+                    <div class="checklist-header">
+                        <h4 class="checklist-title">
+                            <i class="ph ph-check-square"></i> Mandatory Document Checklist
+                        </h4>
+                        <span id="checklistProgress" class="checklist-progress">0/5 Completed</span>
+                    </div>
+                    <p class="checklist-subtitle">Check off items as you prepare your paperwork for your tourist visa application or entry.</p>
+                    <div id="checklistContainer" class="checklist-items">
+                        <!-- Checklist items populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Additional Notes -->
+                <div>
+                    <h4 class="notes-title">
+                        <i class="ph ph-info"></i> Important Guidelines
+                    </h4>
+                    <p id="modalNotes" class="notes-box"></p>
+                </div>
+
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="modal-footer">
+                <button type="button" id="printChecklistBtn" class="btn-secondary">
+                    <i class="ph ph-printer"></i> Print Checklist
+                </button>
+                <button type="button" id="modalCloseBtn" class="btn-primary">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Tourist Travel Visa Requirements And Mandatory Document Checklist | Developed for Frontend Web Development Project</p>
+            <p class="footer-team">Team: The Innovators | Section: K3P26BR</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data and Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
